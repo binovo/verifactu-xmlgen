@@ -184,7 +184,8 @@ export interface Invoice {
     lines?: Array<InvoiceLine>; // either description and vatLines or lines must be included
     total?: number; // if not present, calculated from vatLines and retentionLines.
     retentionAmount?: number; // if not present, calculated from retentionLines.
-    retentionReason?: RetentionReason; // required as of 2027-01-01, for Model 140 in Bizkaia
+    retentionBase?: number; // for Model 140 in Bizkaia: The taxable amount is reported when the income to be taken into account for income tax purposes differs from the VAT taxable amount
+    retentionReason?: RetentionReason; // for Model 140 in Bizkaia: required as of 2027-01-01 if retentionBase informed
     vat?: number; // default vat for lines that do not specify it
     retention?: number; // default retention for lines that do not specify it
     vatKeys?: Array<VatKey>; // default [01] "régimen general"

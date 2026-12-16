@@ -165,6 +165,7 @@ export interface InvoiceFull extends Invoice {
     lines: Array<InvoiceLineFull>;
     total: number;
     retentionAmount: number;
+    retentionBase?: number;
     retentionReason?: RetentionReason;
     vatKeys: Array<VatKey>;
 }
@@ -519,6 +520,7 @@ export function completeInvoice(
         lines: linesFull,
         total: round2(total),
         retentionAmount: round2(retentionAmount),
+        retentionBase: invoice.retentionBase || undefined,
         retentionReason: invoice.retentionReason || undefined,
         vat: invoice.vat || 0.0,
         retention: invoice.retention || 0.0,

@@ -1,3 +1,12 @@
+verifactu-xmlgen (1.0.19) stable; urgency=low
+
+  [ Alicia Rodríguez ]
+  * Ticketbai: Nuevo parámetro retentionBase para indicar importe ingreso
+    si IngresoAComputarIRPFDiferenteBaseImpoIVA
+    Usaremos este parámetro para completar el XML de LROE en la parte de Odoo
+
+ -- Alicia Rodríguez <arodriguez@binovo.es>  Wed, 16 Nov 2026 15:47:00 +0100
+
 verifactu-xmlgen (1.0.18) stable; urgency=low
 
   [ Alicia Rodríguez ]
